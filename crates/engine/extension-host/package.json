@@ -10,7 +10,7 @@
     "bun": ">=1.4.0"
   },
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node init && node build.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "node --test test/*.test.mjs",
     "test:bun": "bun test --timeout 30000 ./test/",

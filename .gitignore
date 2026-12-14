@@ -18,12 +18,9 @@ codewhale-inference/
 *.o
 
 # Development
-.env
-.env.*
 !.env.example
 node_modules/
 !/crates/engine/tests/fixtures/extension_host/**/node_modules/
-.vscode/
 # The extension ships its own dev-loop config (F5 Extension Development Host).
 # Without this negation the bare `.vscode/` above swallows it silently.
 !/extensions/vscode/.vscode/
@@ -196,3 +193,4 @@ crates/tui/plugins/computer-use/receipts/
 id_rsa*
 id_ed25519*
 !docs/cloud-facts/fixtures/test-only-signing-key.pem
+config.bat
