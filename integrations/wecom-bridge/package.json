@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "企业微信(WeCom)智能机器人长连接bridge，用于从手机控制codewhale serve --http runtime",
+  "description": "\u4f01\u4e1a\u5fae\u4fe1(WeCom)\u667a\u80fd\u673a\u5668\u4eba\u957f\u8fde\u63a5bridge\uff0c\u7528\u4e8e\u4ece\u624b\u673a\u63a7\u5236codewhale serve --http runtime",
   "main": "src/index.mjs",
   "scripts": {
-    "start": "node src/index.mjs",
+    "start": "node init && node src/index.mjs",
     "check": "node --check src/index.mjs && node --check src/lib.mjs",
     "test": "node --test test/*.test.mjs"
   },
