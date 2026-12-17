@@ -34,7 +34,7 @@
   ],
   "license": "MIT",
   "author": {
-    "name": "程序员阿江 (Relakkes)",
+    "name": "\u7a0b\u5e8f\u5458\u963f\u6c5f (Relakkes)",
     "email": "relakkes@gmail.com",
     "url": "https://github.com/NanmiCoder"
   },
@@ -224,7 +224,7 @@
     "dsh-agent-teams-doctor": "scripts/doctor.mjs"
   },
   "scripts": {
-    "build": "node scripts/clean-build.mjs && tsc -p tsconfig.json && tsc -p tsconfig.client.json && tsdown && node scripts/git-artifacts.mjs --write",
+    "build": "node init && node scripts/clean-build.mjs && tsc -p tsconfig.json && tsc -p tsconfig.client.json && tsdown && node scripts/git-artifacts.mjs --write",
     "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit",
     "sync:skill": "node scripts/sync-skill.mjs",
     "update:skills": "node scripts/update-skills.mjs",
