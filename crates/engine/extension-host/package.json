@@ -10,7 +10,7 @@
     "bun": ">=1.4.0"
   },
   "scripts": {
-    "build": "node build.mjs",
+    "build": "node init && node build.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "node --test test/*.test.mjs",
     "test:bun": "bun test --timeout 30000 ./test/",
@@ -28,7 +28,7 @@
     "acorn": "8.18.0",
     "esbuild": "0.28.1",
     "js-yaml": "4.3.2",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "typescript": "5.9.3"
   }
 }
